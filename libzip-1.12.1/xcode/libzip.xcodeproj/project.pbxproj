@@ -1,0 +1,741 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		4B1121010000000000000001 /* zip.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B1122010000000000000001 /* zip.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4B1121010000000000000002 /* zipconf.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B1122010000000000000002 /* zipconf.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4B1121020000000000000001 /* siphash.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000001 /* siphash.c */; };
+		4B1121020000000000000002 /* zip_add.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000002 /* zip_add.c */; };
+		4B1121020000000000000003 /* zip_add_dir.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000003 /* zip_add_dir.c */; };
+		4B1121020000000000000004 /* zip_add_entry.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000004 /* zip_add_entry.c */; };
+		4B1121020000000000000005 /* zip_algorithm_deflate.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000005 /* zip_algorithm_deflate.c */; };
+		4B1121020000000000000006 /* zip_buffer.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000006 /* zip_buffer.c */; };
+		4B1121020000000000000007 /* zip_close.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000007 /* zip_close.c */; };
+		4B1121020000000000000008 /* zip_crypto.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000008 /* zip_crypto.c */; };
+		4B1121020000000000000009 /* zip_crypto_commoncrypto.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000009 /* zip_crypto_commoncrypto.c */; };
+		4B112102000000000000000A /* zip_delete.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000000A /* zip_delete.c */; };
+		4B112102000000000000000B /* zip_dir_add.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000000B /* zip_dir_add.c */; };
+		4B112102000000000000000C /* zip_dirent.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000000C /* zip_dirent.c */; };
+		4B112102000000000000000D /* zip_discard.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000000D /* zip_discard.c */; };
+		4B112102000000000000000E /* zip_entry.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000000E /* zip_entry.c */; };
+		4B112102000000000000000F /* zip_err_str.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000000F /* zip_err_str.c */; };
+		4B1121020000000000000010 /* zip_error.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000010 /* zip_error.c */; };
+		4B1121020000000000000011 /* zip_error_clear.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000011 /* zip_error_clear.c */; };
+		4B1121020000000000000012 /* zip_error_get.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000012 /* zip_error_get.c */; };
+		4B1121020000000000000013 /* zip_error_get_sys_type.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000013 /* zip_error_get_sys_type.c */; };
+		4B1121020000000000000014 /* zip_error_strerror.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000014 /* zip_error_strerror.c */; };
+		4B1121020000000000000015 /* zip_error_to_str.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000015 /* zip_error_to_str.c */; };
+		4B1121020000000000000016 /* zip_extra_field.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000016 /* zip_extra_field.c */; };
+		4B1121020000000000000017 /* zip_extra_field_api.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000017 /* zip_extra_field_api.c */; };
+		4B1121020000000000000018 /* zip_fclose.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000018 /* zip_fclose.c */; };
+		4B1121020000000000000019 /* zip_fdopen.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000019 /* zip_fdopen.c */; };
+		4B112102000000000000001A /* zip_file_add.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000001A /* zip_file_add.c */; };
+		4B112102000000000000001B /* zip_file_error_clear.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000001B /* zip_file_error_clear.c */; };
+		4B112102000000000000001C /* zip_file_error_get.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000001C /* zip_file_error_get.c */; };
+		4B112102000000000000001D /* zip_file_get_comment.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000001D /* zip_file_get_comment.c */; };
+		4B112102000000000000001E /* zip_file_get_external_attributes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000001E /* zip_file_get_external_attributes.c */; };
+		4B112102000000000000001F /* zip_file_get_offset.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000001F /* zip_file_get_offset.c */; };
+		4B1121020000000000000020 /* zip_file_rename.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000020 /* zip_file_rename.c */; };
+		4B1121020000000000000021 /* zip_file_replace.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000021 /* zip_file_replace.c */; };
+		4B1121020000000000000022 /* zip_file_set_comment.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000022 /* zip_file_set_comment.c */; };
+		4B1121020000000000000023 /* zip_file_set_encryption.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000023 /* zip_file_set_encryption.c */; };
+		4B1121020000000000000024 /* zip_file_set_external_attributes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000024 /* zip_file_set_external_attributes.c */; };
+		4B1121020000000000000025 /* zip_file_set_mtime.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000025 /* zip_file_set_mtime.c */; };
+		4B1121020000000000000026 /* zip_file_strerror.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000026 /* zip_file_strerror.c */; };
+		4B1121020000000000000027 /* zip_fopen.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000027 /* zip_fopen.c */; };
+		4B1121020000000000000028 /* zip_fopen_encrypted.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000028 /* zip_fopen_encrypted.c */; };
+		4B1121020000000000000029 /* zip_fopen_index.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000029 /* zip_fopen_index.c */; };
+		4B112102000000000000002A /* zip_fopen_index_encrypted.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000002A /* zip_fopen_index_encrypted.c */; };
+		4B112102000000000000002B /* zip_fread.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000002B /* zip_fread.c */; };
+		4B112102000000000000002C /* zip_fseek.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000002C /* zip_fseek.c */; };
+		4B112102000000000000002D /* zip_ftell.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000002D /* zip_ftell.c */; };
+		4B112102000000000000002E /* zip_get_archive_comment.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000002E /* zip_get_archive_comment.c */; };
+		4B112102000000000000002F /* zip_get_archive_flag.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000002F /* zip_get_archive_flag.c */; };
+		4B1121020000000000000030 /* zip_get_encryption_implementation.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000030 /* zip_get_encryption_implementation.c */; };
+		4B1121020000000000000031 /* zip_get_file_comment.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000031 /* zip_get_file_comment.c */; };
+		4B1121020000000000000032 /* zip_get_name.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000032 /* zip_get_name.c */; };
+		4B1121020000000000000033 /* zip_get_num_entries.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000033 /* zip_get_num_entries.c */; };
+		4B1121020000000000000034 /* zip_get_num_files.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000034 /* zip_get_num_files.c */; };
+		4B1121020000000000000035 /* zip_hash.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000035 /* zip_hash.c */; };
+		4B1121020000000000000036 /* zip_io_util.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000036 /* zip_io_util.c */; };
+		4B1121020000000000000037 /* zip_libzip_version.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000037 /* zip_libzip_version.c */; };
+		4B1121020000000000000038 /* zip_memdup.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000038 /* zip_memdup.c */; };
+		4B1121020000000000000039 /* zip_name_locate.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000039 /* zip_name_locate.c */; };
+		4B112102000000000000003A /* zip_new.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000003A /* zip_new.c */; };
+		4B112102000000000000003B /* zip_open.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000003B /* zip_open.c */; };
+		4B112102000000000000003C /* zip_pkware.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000003C /* zip_pkware.c */; };
+		4B112102000000000000003D /* zip_progress.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000003D /* zip_progress.c */; };
+		4B112102000000000000003E /* zip_random_unix.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000003E /* zip_random_unix.c */; };
+		4B112102000000000000003F /* zip_realloc.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000003F /* zip_realloc.c */; };
+		4B1121020000000000000040 /* zip_rename.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000040 /* zip_rename.c */; };
+		4B1121020000000000000041 /* zip_replace.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000041 /* zip_replace.c */; };
+		4B1121020000000000000042 /* zip_set_archive_comment.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000042 /* zip_set_archive_comment.c */; };
+		4B1121020000000000000043 /* zip_set_archive_flag.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000043 /* zip_set_archive_flag.c */; };
+		4B1121020000000000000044 /* zip_set_default_password.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000044 /* zip_set_default_password.c */; };
+		4B1121020000000000000045 /* zip_set_file_comment.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000045 /* zip_set_file_comment.c */; };
+		4B1121020000000000000046 /* zip_set_file_compression.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000046 /* zip_set_file_compression.c */; };
+		4B1121020000000000000047 /* zip_set_name.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000047 /* zip_set_name.c */; };
+		4B1121020000000000000048 /* zip_source_accept_empty.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000048 /* zip_source_accept_empty.c */; };
+		4B1121020000000000000049 /* zip_source_at_eof.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000049 /* zip_source_at_eof.c */; };
+		4B112102000000000000004A /* zip_source_begin_write.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000004A /* zip_source_begin_write.c */; };
+		4B112102000000000000004B /* zip_source_begin_write_cloning.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000004B /* zip_source_begin_write_cloning.c */; };
+		4B112102000000000000004C /* zip_source_buffer.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000004C /* zip_source_buffer.c */; };
+		4B112102000000000000004D /* zip_source_call.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000004D /* zip_source_call.c */; };
+		4B112102000000000000004E /* zip_source_close.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000004E /* zip_source_close.c */; };
+		4B112102000000000000004F /* zip_source_commit_write.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000004F /* zip_source_commit_write.c */; };
+		4B1121020000000000000050 /* zip_source_compress.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000050 /* zip_source_compress.c */; };
+		4B1121020000000000000051 /* zip_source_crc.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000051 /* zip_source_crc.c */; };
+		4B1121020000000000000052 /* zip_source_error.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000052 /* zip_source_error.c */; };
+		4B1121020000000000000053 /* zip_source_file_common.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000053 /* zip_source_file_common.c */; };
+		4B1121020000000000000054 /* zip_source_file_stdio.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000054 /* zip_source_file_stdio.c */; };
+		4B1121020000000000000055 /* zip_source_file_stdio_named.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000055 /* zip_source_file_stdio_named.c */; };
+		4B1121020000000000000056 /* zip_source_free.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000056 /* zip_source_free.c */; };
+		4B1121020000000000000057 /* zip_source_function.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000057 /* zip_source_function.c */; };
+		4B1121020000000000000058 /* zip_source_get_dostime.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000058 /* zip_source_get_dostime.c */; };
+		4B1121020000000000000059 /* zip_source_get_file_attributes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000059 /* zip_source_get_file_attributes.c */; };
+		4B112102000000000000005A /* zip_source_is_deleted.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000005A /* zip_source_is_deleted.c */; };
+		4B112102000000000000005B /* zip_source_layered.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000005B /* zip_source_layered.c */; };
+		4B112102000000000000005C /* zip_source_open.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000005C /* zip_source_open.c */; };
+		4B112102000000000000005D /* zip_source_pass_to_lower_layer.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000005D /* zip_source_pass_to_lower_layer.c */; };
+		4B112102000000000000005E /* zip_source_pkware_decode.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000005E /* zip_source_pkware_decode.c */; };
+		4B112102000000000000005F /* zip_source_pkware_encode.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000005F /* zip_source_pkware_encode.c */; };
+		4B1121020000000000000060 /* zip_source_read.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000060 /* zip_source_read.c */; };
+		4B1121020000000000000061 /* zip_source_remove.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000061 /* zip_source_remove.c */; };
+		4B1121020000000000000062 /* zip_source_rollback_write.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000062 /* zip_source_rollback_write.c */; };
+		4B1121020000000000000063 /* zip_source_seek.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000063 /* zip_source_seek.c */; };
+		4B1121020000000000000064 /* zip_source_seek_write.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000064 /* zip_source_seek_write.c */; };
+		4B1121020000000000000065 /* zip_source_stat.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000065 /* zip_source_stat.c */; };
+		4B1121020000000000000066 /* zip_source_supports.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000066 /* zip_source_supports.c */; };
+		4B1121020000000000000067 /* zip_source_tell.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000067 /* zip_source_tell.c */; };
+		4B1121020000000000000068 /* zip_source_tell_write.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000068 /* zip_source_tell_write.c */; };
+		4B1121020000000000000069 /* zip_source_window.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000069 /* zip_source_window.c */; };
+		4B112102000000000000006A /* zip_source_winzip_aes_decode.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000006A /* zip_source_winzip_aes_decode.c */; };
+		4B112102000000000000006B /* zip_source_winzip_aes_encode.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000006B /* zip_source_winzip_aes_encode.c */; };
+		4B112102000000000000006C /* zip_source_write.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000006C /* zip_source_write.c */; };
+		4B112102000000000000006D /* zip_source_zip.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000006D /* zip_source_zip.c */; };
+		4B112102000000000000006E /* zip_source_zip_new.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000006E /* zip_source_zip_new.c */; };
+		4B112102000000000000006F /* zip_stat.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B112202000000000000006F /* zip_stat.c */; };
+		4B1121020000000000000070 /* zip_stat_index.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000070 /* zip_stat_index.c */; };
+		4B1121020000000000000071 /* zip_stat_init.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000071 /* zip_stat_init.c */; };
+		4B1121020000000000000072 /* zip_strerror.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000072 /* zip_strerror.c */; };
+		4B1121020000000000000073 /* zip_string.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000073 /* zip_string.c */; };
+		4B1121020000000000000074 /* zip_unchange.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000074 /* zip_unchange.c */; };
+		4B1121020000000000000075 /* zip_unchange_all.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000075 /* zip_unchange_all.c */; };
+		4B1121020000000000000076 /* zip_unchange_archive.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000076 /* zip_unchange_archive.c */; };
+		4B1121020000000000000077 /* zip_unchange_data.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000077 /* zip_unchange_data.c */; };
+		4B1121020000000000000078 /* zip_utf-8.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000078 /* zip_utf-8.c */; };
+		4B1121020000000000000079 /* zip_winzip_aes.c in Sources */ = {isa = PBXBuildFile; fileRef = 4B1122020000000000000079 /* zip_winzip_aes.c */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		4B01D68B15B2F3F1002D5007 /* libzip.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = libzip.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B1122010000000000000001 /* zip.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = zip.h; path = ../lib/zip.h; sourceTree = "<group>"; };
+		4B1122010000000000000002 /* zipconf.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = zipconf.h; sourceTree = "<group>"; };
+		4B1122010000000000000003 /* config.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = config.h; sourceTree = "<group>"; };
+		4B1122010000000000000004 /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4B1122020000000000000001 /* siphash.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = siphash.c; path = ../lib/siphash.c; sourceTree = "<group>"; };
+		4B1122020000000000000002 /* zip_add.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_add.c; path = ../lib/zip_add.c; sourceTree = "<group>"; };
+		4B1122020000000000000003 /* zip_add_dir.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_add_dir.c; path = ../lib/zip_add_dir.c; sourceTree = "<group>"; };
+		4B1122020000000000000004 /* zip_add_entry.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_add_entry.c; path = ../lib/zip_add_entry.c; sourceTree = "<group>"; };
+		4B1122020000000000000005 /* zip_algorithm_deflate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_algorithm_deflate.c; path = ../lib/zip_algorithm_deflate.c; sourceTree = "<group>"; };
+		4B1122020000000000000006 /* zip_buffer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_buffer.c; path = ../lib/zip_buffer.c; sourceTree = "<group>"; };
+		4B1122020000000000000007 /* zip_close.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_close.c; path = ../lib/zip_close.c; sourceTree = "<group>"; };
+		4B1122020000000000000008 /* zip_crypto.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_crypto.c; path = ../lib/zip_crypto.c; sourceTree = "<group>"; };
+		4B1122020000000000000009 /* zip_crypto_commoncrypto.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_crypto_commoncrypto.c; path = ../lib/zip_crypto_commoncrypto.c; sourceTree = "<group>"; };
+		4B112202000000000000000A /* zip_delete.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_delete.c; path = ../lib/zip_delete.c; sourceTree = "<group>"; };
+		4B112202000000000000000B /* zip_dir_add.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_dir_add.c; path = ../lib/zip_dir_add.c; sourceTree = "<group>"; };
+		4B112202000000000000000C /* zip_dirent.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_dirent.c; path = ../lib/zip_dirent.c; sourceTree = "<group>"; };
+		4B112202000000000000000D /* zip_discard.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_discard.c; path = ../lib/zip_discard.c; sourceTree = "<group>"; };
+		4B112202000000000000000E /* zip_entry.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_entry.c; path = ../lib/zip_entry.c; sourceTree = "<group>"; };
+		4B112202000000000000000F /* zip_err_str.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = zip_err_str.c; sourceTree = "<group>"; };
+		4B1122020000000000000010 /* zip_error.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_error.c; path = ../lib/zip_error.c; sourceTree = "<group>"; };
+		4B1122020000000000000011 /* zip_error_clear.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_error_clear.c; path = ../lib/zip_error_clear.c; sourceTree = "<group>"; };
+		4B1122020000000000000012 /* zip_error_get.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_error_get.c; path = ../lib/zip_error_get.c; sourceTree = "<group>"; };
+		4B1122020000000000000013 /* zip_error_get_sys_type.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_error_get_sys_type.c; path = ../lib/zip_error_get_sys_type.c; sourceTree = "<group>"; };
+		4B1122020000000000000014 /* zip_error_strerror.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_error_strerror.c; path = ../lib/zip_error_strerror.c; sourceTree = "<group>"; };
+		4B1122020000000000000015 /* zip_error_to_str.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_error_to_str.c; path = ../lib/zip_error_to_str.c; sourceTree = "<group>"; };
+		4B1122020000000000000016 /* zip_extra_field.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_extra_field.c; path = ../lib/zip_extra_field.c; sourceTree = "<group>"; };
+		4B1122020000000000000017 /* zip_extra_field_api.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_extra_field_api.c; path = ../lib/zip_extra_field_api.c; sourceTree = "<group>"; };
+		4B1122020000000000000018 /* zip_fclose.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fclose.c; path = ../lib/zip_fclose.c; sourceTree = "<group>"; };
+		4B1122020000000000000019 /* zip_fdopen.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fdopen.c; path = ../lib/zip_fdopen.c; sourceTree = "<group>"; };
+		4B112202000000000000001A /* zip_file_add.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_add.c; path = ../lib/zip_file_add.c; sourceTree = "<group>"; };
+		4B112202000000000000001B /* zip_file_error_clear.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_error_clear.c; path = ../lib/zip_file_error_clear.c; sourceTree = "<group>"; };
+		4B112202000000000000001C /* zip_file_error_get.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_error_get.c; path = ../lib/zip_file_error_get.c; sourceTree = "<group>"; };
+		4B112202000000000000001D /* zip_file_get_comment.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_get_comment.c; path = ../lib/zip_file_get_comment.c; sourceTree = "<group>"; };
+		4B112202000000000000001E /* zip_file_get_external_attributes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_get_external_attributes.c; path = ../lib/zip_file_get_external_attributes.c; sourceTree = "<group>"; };
+		4B112202000000000000001F /* zip_file_get_offset.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_get_offset.c; path = ../lib/zip_file_get_offset.c; sourceTree = "<group>"; };
+		4B1122020000000000000020 /* zip_file_rename.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_rename.c; path = ../lib/zip_file_rename.c; sourceTree = "<group>"; };
+		4B1122020000000000000021 /* zip_file_replace.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_replace.c; path = ../lib/zip_file_replace.c; sourceTree = "<group>"; };
+		4B1122020000000000000022 /* zip_file_set_comment.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_set_comment.c; path = ../lib/zip_file_set_comment.c; sourceTree = "<group>"; };
+		4B1122020000000000000023 /* zip_file_set_encryption.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_set_encryption.c; path = ../lib/zip_file_set_encryption.c; sourceTree = "<group>"; };
+		4B1122020000000000000024 /* zip_file_set_external_attributes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_set_external_attributes.c; path = ../lib/zip_file_set_external_attributes.c; sourceTree = "<group>"; };
+		4B1122020000000000000025 /* zip_file_set_mtime.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_set_mtime.c; path = ../lib/zip_file_set_mtime.c; sourceTree = "<group>"; };
+		4B1122020000000000000026 /* zip_file_strerror.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_file_strerror.c; path = ../lib/zip_file_strerror.c; sourceTree = "<group>"; };
+		4B1122020000000000000027 /* zip_fopen.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fopen.c; path = ../lib/zip_fopen.c; sourceTree = "<group>"; };
+		4B1122020000000000000028 /* zip_fopen_encrypted.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fopen_encrypted.c; path = ../lib/zip_fopen_encrypted.c; sourceTree = "<group>"; };
+		4B1122020000000000000029 /* zip_fopen_index.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fopen_index.c; path = ../lib/zip_fopen_index.c; sourceTree = "<group>"; };
+		4B112202000000000000002A /* zip_fopen_index_encrypted.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fopen_index_encrypted.c; path = ../lib/zip_fopen_index_encrypted.c; sourceTree = "<group>"; };
+		4B112202000000000000002B /* zip_fread.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fread.c; path = ../lib/zip_fread.c; sourceTree = "<group>"; };
+		4B112202000000000000002C /* zip_fseek.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_fseek.c; path = ../lib/zip_fseek.c; sourceTree = "<group>"; };
+		4B112202000000000000002D /* zip_ftell.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_ftell.c; path = ../lib/zip_ftell.c; sourceTree = "<group>"; };
+		4B112202000000000000002E /* zip_get_archive_comment.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_archive_comment.c; path = ../lib/zip_get_archive_comment.c; sourceTree = "<group>"; };
+		4B112202000000000000002F /* zip_get_archive_flag.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_archive_flag.c; path = ../lib/zip_get_archive_flag.c; sourceTree = "<group>"; };
+		4B1122020000000000000030 /* zip_get_encryption_implementation.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_encryption_implementation.c; path = ../lib/zip_get_encryption_implementation.c; sourceTree = "<group>"; };
+		4B1122020000000000000031 /* zip_get_file_comment.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_file_comment.c; path = ../lib/zip_get_file_comment.c; sourceTree = "<group>"; };
+		4B1122020000000000000032 /* zip_get_name.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_name.c; path = ../lib/zip_get_name.c; sourceTree = "<group>"; };
+		4B1122020000000000000033 /* zip_get_num_entries.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_num_entries.c; path = ../lib/zip_get_num_entries.c; sourceTree = "<group>"; };
+		4B1122020000000000000034 /* zip_get_num_files.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_get_num_files.c; path = ../lib/zip_get_num_files.c; sourceTree = "<group>"; };
+		4B1122020000000000000035 /* zip_hash.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_hash.c; path = ../lib/zip_hash.c; sourceTree = "<group>"; };
+		4B1122020000000000000036 /* zip_io_util.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_io_util.c; path = ../lib/zip_io_util.c; sourceTree = "<group>"; };
+		4B1122020000000000000037 /* zip_libzip_version.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_libzip_version.c; path = ../lib/zip_libzip_version.c; sourceTree = "<group>"; };
+		4B1122020000000000000038 /* zip_memdup.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_memdup.c; path = ../lib/zip_memdup.c; sourceTree = "<group>"; };
+		4B1122020000000000000039 /* zip_name_locate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_name_locate.c; path = ../lib/zip_name_locate.c; sourceTree = "<group>"; };
+		4B112202000000000000003A /* zip_new.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_new.c; path = ../lib/zip_new.c; sourceTree = "<group>"; };
+		4B112202000000000000003B /* zip_open.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_open.c; path = ../lib/zip_open.c; sourceTree = "<group>"; };
+		4B112202000000000000003C /* zip_pkware.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_pkware.c; path = ../lib/zip_pkware.c; sourceTree = "<group>"; };
+		4B112202000000000000003D /* zip_progress.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_progress.c; path = ../lib/zip_progress.c; sourceTree = "<group>"; };
+		4B112202000000000000003E /* zip_random_unix.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_random_unix.c; path = ../lib/zip_random_unix.c; sourceTree = "<group>"; };
+		4B112202000000000000003F /* zip_realloc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_realloc.c; path = ../lib/zip_realloc.c; sourceTree = "<group>"; };
+		4B1122020000000000000040 /* zip_rename.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_rename.c; path = ../lib/zip_rename.c; sourceTree = "<group>"; };
+		4B1122020000000000000041 /* zip_replace.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_replace.c; path = ../lib/zip_replace.c; sourceTree = "<group>"; };
+		4B1122020000000000000042 /* zip_set_archive_comment.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_set_archive_comment.c; path = ../lib/zip_set_archive_comment.c; sourceTree = "<group>"; };
+		4B1122020000000000000043 /* zip_set_archive_flag.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_set_archive_flag.c; path = ../lib/zip_set_archive_flag.c; sourceTree = "<group>"; };
+		4B1122020000000000000044 /* zip_set_default_password.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_set_default_password.c; path = ../lib/zip_set_default_password.c; sourceTree = "<group>"; };
+		4B1122020000000000000045 /* zip_set_file_comment.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_set_file_comment.c; path = ../lib/zip_set_file_comment.c; sourceTree = "<group>"; };
+		4B1122020000000000000046 /* zip_set_file_compression.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_set_file_compression.c; path = ../lib/zip_set_file_compression.c; sourceTree = "<group>"; };
+		4B1122020000000000000047 /* zip_set_name.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_set_name.c; path = ../lib/zip_set_name.c; sourceTree = "<group>"; };
+		4B1122020000000000000048 /* zip_source_accept_empty.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_accept_empty.c; path = ../lib/zip_source_accept_empty.c; sourceTree = "<group>"; };
+		4B1122020000000000000049 /* zip_source_at_eof.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_at_eof.c; path = ../lib/zip_source_at_eof.c; sourceTree = "<group>"; };
+		4B112202000000000000004A /* zip_source_begin_write.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_begin_write.c; path = ../lib/zip_source_begin_write.c; sourceTree = "<group>"; };
+		4B112202000000000000004B /* zip_source_begin_write_cloning.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_begin_write_cloning.c; path = ../lib/zip_source_begin_write_cloning.c; sourceTree = "<group>"; };
+		4B112202000000000000004C /* zip_source_buffer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_buffer.c; path = ../lib/zip_source_buffer.c; sourceTree = "<group>"; };
+		4B112202000000000000004D /* zip_source_call.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_call.c; path = ../lib/zip_source_call.c; sourceTree = "<group>"; };
+		4B112202000000000000004E /* zip_source_close.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_close.c; path = ../lib/zip_source_close.c; sourceTree = "<group>"; };
+		4B112202000000000000004F /* zip_source_commit_write.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_commit_write.c; path = ../lib/zip_source_commit_write.c; sourceTree = "<group>"; };
+		4B1122020000000000000050 /* zip_source_compress.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_compress.c; path = ../lib/zip_source_compress.c; sourceTree = "<group>"; };
+		4B1122020000000000000051 /* zip_source_crc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_crc.c; path = ../lib/zip_source_crc.c; sourceTree = "<group>"; };
+		4B1122020000000000000052 /* zip_source_error.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_error.c; path = ../lib/zip_source_error.c; sourceTree = "<group>"; };
+		4B1122020000000000000053 /* zip_source_file_common.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_file_common.c; path = ../lib/zip_source_file_common.c; sourceTree = "<group>"; };
+		4B1122020000000000000054 /* zip_source_file_stdio.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_file_stdio.c; path = ../lib/zip_source_file_stdio.c; sourceTree = "<group>"; };
+		4B1122020000000000000055 /* zip_source_file_stdio_named.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_file_stdio_named.c; path = ../lib/zip_source_file_stdio_named.c; sourceTree = "<group>"; };
+		4B1122020000000000000056 /* zip_source_free.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_free.c; path = ../lib/zip_source_free.c; sourceTree = "<group>"; };
+		4B1122020000000000000057 /* zip_source_function.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_function.c; path = ../lib/zip_source_function.c; sourceTree = "<group>"; };
+		4B1122020000000000000058 /* zip_source_get_dostime.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_get_dostime.c; path = ../lib/zip_source_get_dostime.c; sourceTree = "<group>"; };
+		4B1122020000000000000059 /* zip_source_get_file_attributes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_get_file_attributes.c; path = ../lib/zip_source_get_file_attributes.c; sourceTree = "<group>"; };
+		4B112202000000000000005A /* zip_source_is_deleted.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_is_deleted.c; path = ../lib/zip_source_is_deleted.c; sourceTree = "<group>"; };
+		4B112202000000000000005B /* zip_source_layered.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_layered.c; path = ../lib/zip_source_layered.c; sourceTree = "<group>"; };
+		4B112202000000000000005C /* zip_source_open.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_open.c; path = ../lib/zip_source_open.c; sourceTree = "<group>"; };
+		4B112202000000000000005D /* zip_source_pass_to_lower_layer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_pass_to_lower_layer.c; path = ../lib/zip_source_pass_to_lower_layer.c; sourceTree = "<group>"; };
+		4B112202000000000000005E /* zip_source_pkware_decode.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_pkware_decode.c; path = ../lib/zip_source_pkware_decode.c; sourceTree = "<group>"; };
+		4B112202000000000000005F /* zip_source_pkware_encode.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_pkware_encode.c; path = ../lib/zip_source_pkware_encode.c; sourceTree = "<group>"; };
+		4B1122020000000000000060 /* zip_source_read.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_read.c; path = ../lib/zip_source_read.c; sourceTree = "<group>"; };
+		4B1122020000000000000061 /* zip_source_remove.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_remove.c; path = ../lib/zip_source_remove.c; sourceTree = "<group>"; };
+		4B1122020000000000000062 /* zip_source_rollback_write.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_rollback_write.c; path = ../lib/zip_source_rollback_write.c; sourceTree = "<group>"; };
+		4B1122020000000000000063 /* zip_source_seek.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_seek.c; path = ../lib/zip_source_seek.c; sourceTree = "<group>"; };
+		4B1122020000000000000064 /* zip_source_seek_write.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_seek_write.c; path = ../lib/zip_source_seek_write.c; sourceTree = "<group>"; };
+		4B1122020000000000000065 /* zip_source_stat.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_stat.c; path = ../lib/zip_source_stat.c; sourceTree = "<group>"; };
+		4B1122020000000000000066 /* zip_source_supports.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_supports.c; path = ../lib/zip_source_supports.c; sourceTree = "<group>"; };
+		4B1122020000000000000067 /* zip_source_tell.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_tell.c; path = ../lib/zip_source_tell.c; sourceTree = "<group>"; };
+		4B1122020000000000000068 /* zip_source_tell_write.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_tell_write.c; path = ../lib/zip_source_tell_write.c; sourceTree = "<group>"; };
+		4B1122020000000000000069 /* zip_source_window.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_window.c; path = ../lib/zip_source_window.c; sourceTree = "<group>"; };
+		4B112202000000000000006A /* zip_source_winzip_aes_decode.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_winzip_aes_decode.c; path = ../lib/zip_source_winzip_aes_decode.c; sourceTree = "<group>"; };
+		4B112202000000000000006B /* zip_source_winzip_aes_encode.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_winzip_aes_encode.c; path = ../lib/zip_source_winzip_aes_encode.c; sourceTree = "<group>"; };
+		4B112202000000000000006C /* zip_source_write.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_write.c; path = ../lib/zip_source_write.c; sourceTree = "<group>"; };
+		4B112202000000000000006D /* zip_source_zip.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_zip.c; path = ../lib/zip_source_zip.c; sourceTree = "<group>"; };
+		4B112202000000000000006E /* zip_source_zip_new.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_source_zip_new.c; path = ../lib/zip_source_zip_new.c; sourceTree = "<group>"; };
+		4B112202000000000000006F /* zip_stat.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_stat.c; path = ../lib/zip_stat.c; sourceTree = "<group>"; };
+		4B1122020000000000000070 /* zip_stat_index.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_stat_index.c; path = ../lib/zip_stat_index.c; sourceTree = "<group>"; };
+		4B1122020000000000000071 /* zip_stat_init.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_stat_init.c; path = ../lib/zip_stat_init.c; sourceTree = "<group>"; };
+		4B1122020000000000000072 /* zip_strerror.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_strerror.c; path = ../lib/zip_strerror.c; sourceTree = "<group>"; };
+		4B1122020000000000000073 /* zip_string.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_string.c; path = ../lib/zip_string.c; sourceTree = "<group>"; };
+		4B1122020000000000000074 /* zip_unchange.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_unchange.c; path = ../lib/zip_unchange.c; sourceTree = "<group>"; };
+		4B1122020000000000000075 /* zip_unchange_all.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_unchange_all.c; path = ../lib/zip_unchange_all.c; sourceTree = "<group>"; };
+		4B1122020000000000000076 /* zip_unchange_archive.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_unchange_archive.c; path = ../lib/zip_unchange_archive.c; sourceTree = "<group>"; };
+		4B1122020000000000000077 /* zip_unchange_data.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_unchange_data.c; path = ../lib/zip_unchange_data.c; sourceTree = "<group>"; };
+		4B1122020000000000000078 /* zip_utf-8.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = "zip_utf-8.c"; path = "../lib/zip_utf-8.c"; sourceTree = "<group>"; };
+		4B1122020000000000000079 /* zip_winzip_aes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = zip_winzip_aes.c; path = ../lib/zip_winzip_aes.c; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4B01D68815B2F3F1002D5007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4B1123000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				4B1123000000000000000002 /* Sources */,
+				4B1123000000000000000003 /* Supporting Files */,
+				4B1123000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		4B1123000000000000000002 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4B1122020000000000000001 /* siphash.c */,
+				4B1122010000000000000001 /* zip.h */,
+				4B1122020000000000000002 /* zip_add.c */,
+				4B1122020000000000000003 /* zip_add_dir.c */,
+				4B1122020000000000000004 /* zip_add_entry.c */,
+				4B1122020000000000000005 /* zip_algorithm_deflate.c */,
+				4B1122020000000000000006 /* zip_buffer.c */,
+				4B1122020000000000000007 /* zip_close.c */,
+				4B1122020000000000000008 /* zip_crypto.c */,
+				4B1122020000000000000009 /* zip_crypto_commoncrypto.c */,
+				4B112202000000000000000A /* zip_delete.c */,
+				4B112202000000000000000B /* zip_dir_add.c */,
+				4B112202000000000000000C /* zip_dirent.c */,
+				4B112202000000000000000D /* zip_discard.c */,
+				4B112202000000000000000E /* zip_entry.c */,
+				4B112202000000000000000F /* zip_err_str.c */,
+				4B1122020000000000000010 /* zip_error.c */,
+				4B1122020000000000000011 /* zip_error_clear.c */,
+				4B1122020000000000000012 /* zip_error_get.c */,
+				4B1122020000000000000013 /* zip_error_get_sys_type.c */,
+				4B1122020000000000000014 /* zip_error_strerror.c */,
+				4B1122020000000000000015 /* zip_error_to_str.c */,
+				4B1122020000000000000016 /* zip_extra_field.c */,
+				4B1122020000000000000017 /* zip_extra_field_api.c */,
+				4B1122020000000000000018 /* zip_fclose.c */,
+				4B1122020000000000000019 /* zip_fdopen.c */,
+				4B112202000000000000001A /* zip_file_add.c */,
+				4B112202000000000000001B /* zip_file_error_clear.c */,
+				4B112202000000000000001C /* zip_file_error_get.c */,
+				4B112202000000000000001D /* zip_file_get_comment.c */,
+				4B112202000000000000001E /* zip_file_get_external_attributes.c */,
+				4B112202000000000000001F /* zip_file_get_offset.c */,
+				4B1122020000000000000020 /* zip_file_rename.c */,
+				4B1122020000000000000021 /* zip_file_replace.c */,
+				4B1122020000000000000022 /* zip_file_set_comment.c */,
+				4B1122020000000000000023 /* zip_file_set_encryption.c */,
+				4B1122020000000000000024 /* zip_file_set_external_attributes.c */,
+				4B1122020000000000000025 /* zip_file_set_mtime.c */,
+				4B1122020000000000000026 /* zip_file_strerror.c */,
+				4B1122020000000000000027 /* zip_fopen.c */,
+				4B1122020000000000000028 /* zip_fopen_encrypted.c */,
+				4B1122020000000000000029 /* zip_fopen_index.c */,
+				4B112202000000000000002A /* zip_fopen_index_encrypted.c */,
+				4B112202000000000000002B /* zip_fread.c */,
+				4B112202000000000000002C /* zip_fseek.c */,
+				4B112202000000000000002D /* zip_ftell.c */,
+				4B112202000000000000002E /* zip_get_archive_comment.c */,
+				4B112202000000000000002F /* zip_get_archive_flag.c */,
+				4B1122020000000000000030 /* zip_get_encryption_implementation.c */,
+				4B1122020000000000000031 /* zip_get_file_comment.c */,
+				4B1122020000000000000032 /* zip_get_name.c */,
+				4B1122020000000000000033 /* zip_get_num_entries.c */,
+				4B1122020000000000000034 /* zip_get_num_files.c */,
+				4B1122020000000000000035 /* zip_hash.c */,
+				4B1122020000000000000036 /* zip_io_util.c */,
+				4B1122020000000000000037 /* zip_libzip_version.c */,
+				4B1122020000000000000038 /* zip_memdup.c */,
+				4B1122020000000000000039 /* zip_name_locate.c */,
+				4B112202000000000000003A /* zip_new.c */,
+				4B112202000000000000003B /* zip_open.c */,
+				4B112202000000000000003C /* zip_pkware.c */,
+				4B112202000000000000003D /* zip_progress.c */,
+				4B112202000000000000003E /* zip_random_unix.c */,
+				4B112202000000000000003F /* zip_realloc.c */,
+				4B1122020000000000000040 /* zip_rename.c */,
+				4B1122020000000000000041 /* zip_replace.c */,
+				4B1122020000000000000042 /* zip_set_archive_comment.c */,
+				4B1122020000000000000043 /* zip_set_archive_flag.c */,
+				4B1122020000000000000044 /* zip_set_default_password.c */,
+				4B1122020000000000000045 /* zip_set_file_comment.c */,
+				4B1122020000000000000046 /* zip_set_file_compression.c */,
+				4B1122020000000000000047 /* zip_set_name.c */,
+				4B1122020000000000000048 /* zip_source_accept_empty.c */,
+				4B1122020000000000000049 /* zip_source_at_eof.c */,
+				4B112202000000000000004A /* zip_source_begin_write.c */,
+				4B112202000000000000004B /* zip_source_begin_write_cloning.c */,
+				4B112202000000000000004C /* zip_source_buffer.c */,
+				4B112202000000000000004D /* zip_source_call.c */,
+				4B112202000000000000004E /* zip_source_close.c */,
+				4B112202000000000000004F /* zip_source_commit_write.c */,
+				4B1122020000000000000050 /* zip_source_compress.c */,
+				4B1122020000000000000051 /* zip_source_crc.c */,
+				4B1122020000000000000052 /* zip_source_error.c */,
+				4B1122020000000000000053 /* zip_source_file_common.c */,
+				4B1122020000000000000054 /* zip_source_file_stdio.c */,
+				4B1122020000000000000055 /* zip_source_file_stdio_named.c */,
+				4B1122020000000000000056 /* zip_source_free.c */,
+				4B1122020000000000000057 /* zip_source_function.c */,
+				4B1122020000000000000058 /* zip_source_get_dostime.c */,
+				4B1122020000000000000059 /* zip_source_get_file_attributes.c */,
+				4B112202000000000000005A /* zip_source_is_deleted.c */,
+				4B112202000000000000005B /* zip_source_layered.c */,
+				4B112202000000000000005C /* zip_source_open.c */,
+				4B112202000000000000005D /* zip_source_pass_to_lower_layer.c */,
+				4B112202000000000000005E /* zip_source_pkware_decode.c */,
+				4B112202000000000000005F /* zip_source_pkware_encode.c */,
+				4B1122020000000000000060 /* zip_source_read.c */,
+				4B1122020000000000000061 /* zip_source_remove.c */,
+				4B1122020000000000000062 /* zip_source_rollback_write.c */,
+				4B1122020000000000000063 /* zip_source_seek.c */,
+				4B1122020000000000000064 /* zip_source_seek_write.c */,
+				4B1122020000000000000065 /* zip_source_stat.c */,
+				4B1122020000000000000066 /* zip_source_supports.c */,
+				4B1122020000000000000067 /* zip_source_tell.c */,
+				4B1122020000000000000068 /* zip_source_tell_write.c */,
+				4B1122020000000000000069 /* zip_source_window.c */,
+				4B112202000000000000006A /* zip_source_winzip_aes_decode.c */,
+				4B112202000000000000006B /* zip_source_winzip_aes_encode.c */,
+				4B112202000000000000006C /* zip_source_write.c */,
+				4B112202000000000000006D /* zip_source_zip.c */,
+				4B112202000000000000006E /* zip_source_zip_new.c */,
+				4B112202000000000000006F /* zip_stat.c */,
+				4B1122020000000000000070 /* zip_stat_index.c */,
+				4B1122020000000000000071 /* zip_stat_init.c */,
+				4B1122020000000000000072 /* zip_strerror.c */,
+				4B1122020000000000000073 /* zip_string.c */,
+				4B1122020000000000000074 /* zip_unchange.c */,
+				4B1122020000000000000075 /* zip_unchange_all.c */,
+				4B1122020000000000000076 /* zip_unchange_archive.c */,
+				4B1122020000000000000077 /* zip_unchange_data.c */,
+				4B1122020000000000000078 /* zip_utf-8.c */,
+				4B1122020000000000000079 /* zip_winzip_aes.c */,
+			);
+			name = Sources;
+			sourceTree = "<group>";
+		};
+		4B1123000000000000000003 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				4B1122010000000000000003 /* config.h */,
+				4B1122010000000000000004 /* Info.plist */,
+				4B1122010000000000000002 /* zipconf.h */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		4B1123000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4B01D68B15B2F3F1002D5007 /* libzip.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		4B01D68915B2F3F1002D5007 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B1121010000000000000001 /* zip.h in Headers */,
+				4B1121010000000000000002 /* zipconf.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		4B01D68A15B2F3F1002D5007 /* libzip */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4B01D69E15B2F3F1002D5007 /* Build configuration list for PBXNativeTarget "libzip" */;
+			buildPhases = (
+				4B01D68615B2F3F1002D5007 /* Sources */,
+				4B01D68815B2F3F1002D5007 /* Frameworks */,
+				4B01D68915B2F3F1002D5007 /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = libzip;
+			productName = libzip;
+			productReference = 4B01D68B15B2F3F1002D5007 /* libzip.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4BDC71BF15B181DA00236D3C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				ORGANIZATIONNAME = NiH;
+			};
+			buildConfigurationList = 4BDC71C215B181DA00236D3C /* Build configuration list for PBXProject "libzip" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 4B1123000000000000000001;
+			productRefGroup = 4B1123000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4B01D68A15B2F3F1002D5007 /* libzip */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4B01D68615B2F3F1002D5007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4B1121020000000000000001 /* siphash.c in Sources */,
+				4B1121020000000000000002 /* zip_add.c in Sources */,
+				4B1121020000000000000003 /* zip_add_dir.c in Sources */,
+				4B1121020000000000000004 /* zip_add_entry.c in Sources */,
+				4B1121020000000000000005 /* zip_algorithm_deflate.c in Sources */,
+				4B1121020000000000000006 /* zip_buffer.c in Sources */,
+				4B1121020000000000000007 /* zip_close.c in Sources */,
+				4B1121020000000000000008 /* zip_crypto.c in Sources */,
+				4B1121020000000000000009 /* zip_crypto_commoncrypto.c in Sources */,
+				4B112102000000000000000A /* zip_delete.c in Sources */,
+				4B112102000000000000000B /* zip_dir_add.c in Sources */,
+				4B112102000000000000000C /* zip_dirent.c in Sources */,
+				4B112102000000000000000D /* zip_discard.c in Sources */,
+				4B112102000000000000000E /* zip_entry.c in Sources */,
+				4B112102000000000000000F /* zip_err_str.c in Sources */,
+				4B1121020000000000000010 /* zip_error.c in Sources */,
+				4B1121020000000000000011 /* zip_error_clear.c in Sources */,
+				4B1121020000000000000012 /* zip_error_get.c in Sources */,
+				4B1121020000000000000013 /* zip_error_get_sys_type.c in Sources */,
+				4B1121020000000000000014 /* zip_error_strerror.c in Sources */,
+				4B1121020000000000000015 /* zip_error_to_str.c in Sources */,
+				4B1121020000000000000016 /* zip_extra_field.c in Sources */,
+				4B1121020000000000000017 /* zip_extra_field_api.c in Sources */,
+				4B1121020000000000000018 /* zip_fclose.c in Sources */,
+				4B1121020000000000000019 /* zip_fdopen.c in Sources */,
+				4B112102000000000000001A /* zip_file_add.c in Sources */,
+				4B112102000000000000001B /* zip_file_error_clear.c in Sources */,
+				4B112102000000000000001C /* zip_file_error_get.c in Sources */,
+				4B112102000000000000001D /* zip_file_get_comment.c in Sources */,
+				4B112102000000000000001E /* zip_file_get_external_attributes.c in Sources */,
+				4B112102000000000000001F /* zip_file_get_offset.c in Sources */,
+				4B1121020000000000000020 /* zip_file_rename.c in Sources */,
+				4B1121020000000000000021 /* zip_file_replace.c in Sources */,
+				4B1121020000000000000022 /* zip_file_set_comment.c in Sources */,
+				4B1121020000000000000023 /* zip_file_set_encryption.c in Sources */,
+				4B1121020000000000000024 /* zip_file_set_external_attributes.c in Sources */,
+				4B1121020000000000000025 /* zip_file_set_mtime.c in Sources */,
+				4B1121020000000000000026 /* zip_file_strerror.c in Sources */,
+				4B1121020000000000000027 /* zip_fopen.c in Sources */,
+				4B1121020000000000000028 /* zip_fopen_encrypted.c in Sources */,
+				4B1121020000000000000029 /* zip_fopen_index.c in Sources */,
+				4B112102000000000000002A /* zip_fopen_index_encrypted.c in Sources */,
+				4B112102000000000000002B /* zip_fread.c in Sources */,
+				4B112102000000000000002C /* zip_fseek.c in Sources */,
+				4B112102000000000000002D /* zip_ftell.c in Sources */,
+				4B112102000000000000002E /* zip_get_archive_comment.c in Sources */,
+				4B112102000000000000002F /* zip_get_archive_flag.c in Sources */,
+				4B1121020000000000000030 /* zip_get_encryption_implementation.c in Sources */,
+				4B1121020000000000000031 /* zip_get_file_comment.c in Sources */,
+				4B1121020000000000000032 /* zip_get_name.c in Sources */,
+				4B1121020000000000000033 /* zip_get_num_entries.c in Sources */,
+				4B1121020000000000000034 /* zip_get_num_files.c in Sources */,
+				4B1121020000000000000035 /* zip_hash.c in Sources */,
+				4B1121020000000000000036 /* zip_io_util.c in Sources */,
+				4B1121020000000000000037 /* zip_libzip_version.c in Sources */,
+				4B1121020000000000000038 /* zip_memdup.c in Sources */,
+				4B1121020000000000000039 /* zip_name_locate.c in Sources */,
+				4B112102000000000000003A /* zip_new.c in Sources */,
+				4B112102000000000000003B /* zip_open.c in Sources */,
+				4B112102000000000000003C /* zip_pkware.c in Sources */,
+				4B112102000000000000003D /* zip_progress.c in Sources */,
+				4B112102000000000000003E /* zip_random_unix.c in Sources */,
+				4B112102000000000000003F /* zip_realloc.c in Sources */,
+				4B1121020000000000000040 /* zip_rename.c in Sources */,
+				4B1121020000000000000041 /* zip_replace.c in Sources */,
+				4B1121020000000000000042 /* zip_set_archive_comment.c in Sources */,
+				4B1121020000000000000043 /* zip_set_archive_flag.c in Sources */,
+				4B1121020000000000000044 /* zip_set_default_password.c in Sources */,
+				4B1121020000000000000045 /* zip_set_file_comment.c in Sources */,
+				4B1121020000000000000046 /* zip_set_file_compression.c in Sources */,
+				4B1121020000000000000047 /* zip_set_name.c in Sources */,
+				4B1121020000000000000048 /* zip_source_accept_empty.c in Sources */,
+				4B1121020000000000000049 /* zip_source_at_eof.c in Sources */,
+				4B112102000000000000004A /* zip_source_begin_write.c in Sources */,
+				4B112102000000000000004B /* zip_source_begin_write_cloning.c in Sources */,
+				4B112102000000000000004C /* zip_source_buffer.c in Sources */,
+				4B112102000000000000004D /* zip_source_call.c in Sources */,
+				4B112102000000000000004E /* zip_source_close.c in Sources */,
+				4B112102000000000000004F /* zip_source_commit_write.c in Sources */,
+				4B1121020000000000000050 /* zip_source_compress.c in Sources */,
+				4B1121020000000000000051 /* zip_source_crc.c in Sources */,
+				4B1121020000000000000052 /* zip_source_error.c in Sources */,
+				4B1121020000000000000053 /* zip_source_file_common.c in Sources */,
+				4B1121020000000000000054 /* zip_source_file_stdio.c in Sources */,
+				4B1121020000000000000055 /* zip_source_file_stdio_named.c in Sources */,
+				4B1121020000000000000056 /* zip_source_free.c in Sources */,
+				4B1121020000000000000057 /* zip_source_function.c in Sources */,
+				4B1121020000000000000058 /* zip_source_get_dostime.c in Sources */,
+				4B1121020000000000000059 /* zip_source_get_file_attributes.c in Sources */,
+				4B112102000000000000005A /* zip_source_is_deleted.c in Sources */,
+				4B112102000000000000005B /* zip_source_layered.c in Sources */,
+				4B112102000000000000005C /* zip_source_open.c in Sources */,
+				4B112102000000000000005D /* zip_source_pass_to_lower_layer.c in Sources */,
+				4B112102000000000000005E /* zip_source_pkware_decode.c in Sources */,
+				4B112102000000000000005F /* zip_source_pkware_encode.c in Sources */,
+				4B1121020000000000000060 /* zip_source_read.c in Sources */,
+				4B1121020000000000000061 /* zip_source_remove.c in Sources */,
+				4B1121020000000000000062 /* zip_source_rollback_write.c in Sources */,
+				4B1121020000000000000063 /* zip_source_seek.c in Sources */,
+				4B1121020000000000000064 /* zip_source_seek_write.c in Sources */,
+				4B1121020000000000000065 /* zip_source_stat.c in Sources */,
+				4B1121020000000000000066 /* zip_source_supports.c in Sources */,
+				4B1121020000000000000067 /* zip_source_tell.c in Sources */,
+				4B1121020000000000000068 /* zip_source_tell_write.c in Sources */,
+				4B1121020000000000000069 /* zip_source_window.c in Sources */,
+				4B112102000000000000006A /* zip_source_winzip_aes_decode.c in Sources */,
+				4B112102000000000000006B /* zip_source_winzip_aes_encode.c in Sources */,
+				4B112102000000000000006C /* zip_source_write.c in Sources */,
+				4B112102000000000000006D /* zip_source_zip.c in Sources */,
+				4B112102000000000000006E /* zip_source_zip_new.c in Sources */,
+				4B112102000000000000006F /* zip_stat.c in Sources */,
+				4B1121020000000000000070 /* zip_stat_index.c in Sources */,
+				4B1121020000000000000071 /* zip_stat_init.c in Sources */,
+				4B1121020000000000000072 /* zip_strerror.c in Sources */,
+				4B1121020000000000000073 /* zip_string.c in Sources */,
+				4B1121020000000000000074 /* zip_unchange.c in Sources */,
+				4B1121020000000000000075 /* zip_unchange_all.c in Sources */,
+				4B1121020000000000000076 /* zip_unchange_archive.c in Sources */,
+				4B1121020000000000000077 /* zip_unchange_data.c in Sources */,
+				4B1121020000000000000078 /* zip_utf-8.c in Sources */,
+				4B1121020000000000000079 /* zip_winzip_aes.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4B01D69C15B2F3F1002D5007 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_DEADCODE_DEADSTORES = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				FRAMEWORK_VERSION = A;
+				GCC_PRECOMPILE_PREFIX_HEADER = NO;
+				GCC_PREFIX_HEADER = "";
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)\"",
+					"\"$(SRCROOT)/../lib\"",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "@rpath";
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "at.nih.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VERSION_INFO_BUILDER = "";
+				VERSION_INFO_FILE = "";
+				WRAPPER_EXTENSION = framework;
+			};
+			name = Debug;
+		};
+		4B01D69D15B2F3F1002D5007 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ANALYZER_DEADCODE_DEADSTORES = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				FRAMEWORK_VERSION = A;
+				GCC_PRECOMPILE_PREFIX_HEADER = NO;
+				GCC_PREFIX_HEADER = "";
+				HEADER_SEARCH_PATHS = (
+					"\"$(SRCROOT)\"",
+					"\"$(SRCROOT)/../lib\"",
+				);
+				INFOPLIST_FILE = Info.plist;
+				INSTALL_PATH = "@rpath";
+				MACH_O_TYPE = staticlib;
+				PRODUCT_BUNDLE_IDENTIFIER = "at.nih.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				VERSION_INFO_BUILDER = "";
+				VERSION_INFO_FILE = "";
+				WRAPPER_EXTENSION = framework;
+			};
+			name = Release;
+		};
+		4BDC71D315B181DA00236D3C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "HAVE_CONFIG_H=1";
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+			};
+			name = Debug;
+		};
+		4BDC71D415B181DA00236D3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = YES;
+				DEAD_CODE_STRIPPING = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "HAVE_CONFIG_H=1";
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4B01D69E15B2F3F1002D5007 /* Build configuration list for PBXNativeTarget "libzip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4B01D69C15B2F3F1002D5007 /* Debug */,
+				4B01D69D15B2F3F1002D5007 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4BDC71C215B181DA00236D3C /* Build configuration list for PBXProject "libzip" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BDC71D315B181DA00236D3C /* Debug */,
+				4BDC71D415B181DA00236D3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4BDC71BF15B181DA00236D3C /* Project object */;
+}
