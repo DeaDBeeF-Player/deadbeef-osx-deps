@@ -1250,7 +1250,8 @@ enum mad_error III_huffdecode(struct mad_bitptr *ptr, mad_fixed_t xr[576],
     }
   }
 
-  assert(-bits_left <= MAD_BUFFER_GUARD * CHAR_BIT);
+  if (-bits_left > MAD_BUFFER_GUARD * CHAR_BIT)
+    return MAD_ERROR_BADHUFFDATA;
 
 # if 0 && defined(DEBUG)
   if (bits_left < 0)
@@ -2629,13 +2630,19 @@ int mad_layer_III(struct mad_stream *stream, struct mad_frame *frame)
 		   *stream->main_data + stream->md_len - si.main_data_begin);
 
       if (md_len > si.main_data_begin) {
-	assert(stream->md_len + md_len -
-	       si.main_data_begin <= MAD_BUFFER_MDLEN);
-
-	memcpy(*stream->main_data + stream->md_len,
-	       mad_bit_nextbyte(&stream->ptr),
-	       frame_used = md_len - si.main_data_begin);
-	stream->md_len += frame_used;
+	if (stream->md_len + md_len -
+	    si.main_data_begin > MAD_BUFFER_MDLEN) {
+	  if (result == 0) {
+	    stream->error = MAD_ERROR_BADDATAPTR;
+	    result = -1;
+	  }
+	}
+	else {
+	  memcpy(*stream->main_data + stream->md_len,
+		 mad_bit_nextbyte(&stream->ptr),
+		 frame_used = md_len - si.main_data_begin);
+	  stream->md_len += frame_used;
+	}
       }
     }
   }
